@@ -57,7 +57,7 @@
 		* I want to click a " edit rating" button and have a modal pop up that allows me to edit a previous rating.
 			* After entering a rating, I want to be able to click "submit rating", have my rating show up as well as have my rating entered into the average rating.
 
-## Editing ratings
+## Deleting ratings
 * As a logged-in user, I want to be able to view any article I have rated and delete a previous accuracy rating.
 	* After I click on the article that I have previously rated:
 		* I want to click a " delete rating" button and have a modal pop up that confirms if I want to delete my rating.
