@@ -86,23 +86,6 @@ As a Developer, I want to display links to my GitHub and LinkedIn profiles so th
 	* After I click on an article:
 		* I want to be able to read the article as well as see the article details (author, date, comments, rating).
 
-## Commenting on articles
-* As a logged-in user, I want to be able to view any article and add a Comment.
-	* After I click on an article (and have read it):
-		* I want to click a "comment" button and have a modal pop up that allows me to add a comment.
-			* After entering a comment, I want to be able to click "submit comment", have my comment show up on a page.
-
-## Editing Comments
-* As a logged-in user, I want to be able to view any article I have commented on and edit the comment.
-	* After I click on the article that I have previously commented on:
-		* I want to click a "edit comment" button and have a modal pop up that allows me to edit a previous comment.
-			* After entering a rating, I want to be able to click "submit comment", and have my updated comment show up on the article
-
-## Deleting comments
-* As a logged-in user, I want to be able to view any article I have commented on and delete a comment.
-	* After I click on the article that I have previously commented on:
-		* I want to click a " delete comment" button and have a modal pop up that confirms if I want to delete my comment.
-			* After confirming deletion, my comment should no longer show up.
 
 ## Rating articles
 * As a logged-in user, I want to be able to view any article and contribute an accuracy rating.
@@ -121,3 +104,20 @@ As a Developer, I want to display links to my GitHub and LinkedIn profiles so th
 	* After I click on the article that I have previously rated:
 		* I want to click a " delete rating" button and have a modal pop up that confirms if I want to delete my rating.
 			* After confirming deletion, my rating should no longer show up nor be in the average ratings.
+## Commenting on articles
+* As a logged-in user, I want to be able to view any article and add a Comment.
+	* After I click on an article (and have read it):
+		* I want to click a "comment" button and have a modal pop up that allows me to add a comment.
+			* After entering a comment, I want to be able to click "submit comment", have my comment show up on a page.
+
+## Editing Comments
+* As a logged-in user, I want to be able to view any article I have commented on and edit the comment.
+	* After I click on the article that I have previously commented on:
+		* I want to click a "edit comment" button and have a modal pop up that allows me to edit a previous comment.
+			* After entering a rating, I want to be able to click "submit comment", and have my updated comment show up on the article
+
+## Deleting comments
+* As a logged-in user, I want to be able to view any article I have commented on and delete a comment.
+	* After I click on the article that I have previously commented on:
+		* I want to click a " delete comment" button and have a modal pop up that confirms if I want to delete my comment.
+			* After confirming deletion, my comment should no longer show up.
