@@ -1,1 +1,1 @@
-![DataBase Scheme for Verity](https://cdn.discordapp.com/attachments/920285009099751524/920285034278158346/unknown.png)
+![DataBase Scheme for Verity](https://cdn.discordapp.com/attachments/920285009099751524/920392964667236372/unknown.png)
