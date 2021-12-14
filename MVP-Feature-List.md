@@ -11,15 +11,15 @@
 
 ## 2. Hosting on Heroku
 
-## 3.Comments
-* Logged-in users can post comments an Articles.
-* Logged-in users can edit or delete their comments Articles.
-* All users can view any comments on any Article.
-
 ## 3.Articles
 * Logged-in users can post an Articles.
 * Logged-in users can edit or delete their Articles.
 * All users can view any Article.
+
+## 4.Comments
+* Logged-in users can post comments an Articles.
+* Logged-in users can edit or delete their comments Articles.
+* All users can view any comments on any Article.
 
 ## 5. Rating Articles
 * Logged-in users can post accuracy Ratings to Articles.
