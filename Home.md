@@ -10,3 +10,7 @@
 
 ## [Database Schema](https://github.com/a-sugawara/Verity/wiki/Database-Schema)
 * Schema of the PostgresQL database
+
+
+## [Database Schema](https://github.com/a-sugawara/Verity/wiki/Wireframes)
+* Rough wire frames of the website
