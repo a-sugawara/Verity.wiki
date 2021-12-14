@@ -1,4 +1,4 @@
-#Welcome to the Verity wiki!
+# Welcome to the Verity wiki!
 
 **Verity**, a clone of Medium, allows users to post, read, edit and delete Articles and leave accuracy scores on other users articles.
 
